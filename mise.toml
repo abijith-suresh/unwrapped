@@ -2,4 +2,4 @@
 # .bun-version. Keep package.json packageManager at the same Bun version.
 [tools]
 bun = "1.4.1"
-node = "24.22.2"
+node = "26.15.1"
