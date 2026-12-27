@@ -12,6 +12,9 @@ bun run verify
 
 Use `bun run format` to format files.
 
+When another checkout is using the preview port, choose a free one for the browser tests with
+`PLAYWRIGHT_PORT=4399 bun run test:e2e:build`. Each run starts its own preview.
+
 ## Project map
 
 - `src/tools/registry.ts` is the tool catalog and route source.
